@@ -14,12 +14,14 @@ transcribes, recognizes and indexes the recordings; the colors and texts are
 | | |
 |---|---|
 | ![The home page with the latest episodes](docs/home.jpg) | ![An episode: who speaks and who is on camera, minute by minute](docs/episode.jpg) |
-| ![What happened in an episode, section by section](docs/transcript.jpg) | ![One person: first and latest words, appearances by year](docs/person.jpg) |
+| ![The transcript, with who is speaking](docs/transcript.jpg) | ![What happened in an episode, section by section](docs/sections.jpg) |
+| ![One person: first and latest words, appearances by year](docs/person.jpg) | ![The recurring stories and how they connect](docs/lore.jpg) |
 | ![Frames found by describing the picture](docs/scenes.jpg) | ![A word over the years, and who says it](docs/thread.jpg) |
-| ![The recurring stories and how they connect](docs/lore.jpg) | ![Statistics](docs/stats.jpg) |
+| ![Statistics](docs/stats.jpg) | ![The same search in light mode](docs/search-light.jpg) |
 
 The pictures are an example: the site pointed at the 1954 *Sherlock Holmes*
-television series, which is in the public domain.
+television series, which is in the public domain. They use the amber theme; there
+are also green, the default, and violet, each in dark and light.
 
 ## What it does
 
@@ -60,8 +62,12 @@ docker run -d -p 3000:3000 -e PROMYTHIUM_API=http://promythium:8000 promythium-a
 
 The archive's name and the line beside it are the name and description of its
 workspace, set in promythium. The rest is in [`.env.example`](.env.example): the
-colors, the site's address, the About text, a contact, a support link, a credit on shared pictures. All of it is
-optional, and read when the site is built.
+colors (green, violet or amber; your own palette goes in `app/globals.css`), the site's address, the About text, a contact, a support link, a credit on shared pictures. All of it is
+optional, and read when the site is built. The icon is `app/icon.svg`, with `favicon.ico` and
+`apple-touch-icon.png` in `public/`: put yours there.
+
+Visitors get dark or light by their own choice, dark in the evening, or what
+their system says.
 
 Recordings play from where they were published: a YouTube video plays in the
 page. An uploaded file shows its transcript and its pictures, and does not play

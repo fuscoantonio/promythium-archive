@@ -1,10 +1,10 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useLayoutEffect, useState } from "react";
+import { KEY, applyTheme } from "@/lib/theme";
 
 /* What is showing is read from the document, not from state: the root layout's
    inline script decided it before React ran. localStorage, not a cookie, so the
    site still sets no cookies. */
-export const KEY = "theme";
 
 function showing(): "dark" | "light" {
   const set = document.documentElement.dataset.theme;
@@ -14,7 +14,11 @@ function showing(): "dark" | "light" {
 
 export function ThemeToggle() {
   const [now, setNow] = useState<"dark" | "light" | null>(null);
-  useEffect(() => { setNow(showing()); }, []);
+  /* When hydration fails, React draws the whole document again, without what the inline script had set on it. */
+  useLayoutEffect(() => {
+    if (!document.documentElement.dataset.theme) applyTheme();
+    setNow(showing());
+  }, []);
   const next = now === "dark" ? "light" : "dark";
   return (
     <button type="button" className="theme-btn"

@@ -11,7 +11,7 @@
     "test:render:record": "node test/render.mjs record",
     "test:fold": "node --experimental-strip-types --no-warnings test/fold.mjs",
     "test:times": "node --experimental-strip-types --no-warnings test/times.mjs",
-    "test:units": "npm run test:fold && npm run test:once && npm run test:thumbs && npm run test:sort && npm run test:faces && npm run test:steps && npm run test:times && npm run test:motion && npm run test:brain && npm run test:upload && npm run test:recap && npm run test:copy",
+    "test:units": "npm run test:fold && npm run test:once && npm run test:thumbs && npm run test:sort && npm run test:faces && npm run test:steps && npm run test:times && npm run test:motion && npm run test:brain && npm run test:upload && npm run test:recap && npm run test:copy && npm run test:themes",
     "test": "npm run test:units && npm run test:render && npm run test:browser",
     "test:steps": "node --experimental-strip-types --no-warnings test/steps.mjs",
     "test:browser": "node test/browser.mjs",
@@ -24,7 +24,8 @@
     "test:brain": "node --experimental-strip-types --no-warnings test/brain.mjs",
     "test:upload": "node --experimental-strip-types --no-warnings test/upload.mjs",
     "test:recap": "node --experimental-strip-types --no-warnings test/recap.mjs",
-    "test:copy": "node test/copy.mjs"
+    "test:copy": "node test/copy.mjs",
+    "test:themes": "node test/themes.mjs"
   },
   "dependencies": {
     "d3-force": "3.0.0",
