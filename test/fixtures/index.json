@@ -1,0 +1,452 @@
+{
+ "/api/demo/manifest": {
+  "file": "cc2593411a4eeb44a1e401a3.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore": {
+  "file": "4fb21ae26b22e7517cc6c5c2.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/people": {
+  "file": "429b460aeb9cf0287d2ecb2d.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/catalogue": {
+  "file": "c6d6de9259aa48af12a6f549.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/notables": {
+  "file": "a36bb0a42a5a6d9c9fe2669c.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content?sort=recent&limit=6&offset=0": {
+  "file": "ca03682c497e7aa38164c7b1.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/jBURVJcu7tk/summary": {
+  "file": "18cbfc81f3032003a3b0a0ed.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/a0JXDrSnztw/sections": {
+  "file": "3e5e531e49694115e7b6f5f7.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/jBURVJcu7tk/sections": {
+  "file": "1918f8ca432747770de2666a.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/R2tu-gMtBYs/summary": {
+  "file": "deba67bae46a89378a77dc8d.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/a0JXDrSnztw/summary": {
+  "file": "c20eb93e7c8e4688f07f6f05.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/iLA-4-A33t4/summary": {
+  "file": "069b0c9b10e6a195a28dc82d.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/summaries?from=1955-10-17&to=1955-10-17": {
+  "file": "014597d5f9ec32d84fba33f3.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/running?from=1955-10-17&to=1955-10-17&limit=4": {
+  "file": "5baad120680a394b52287d7c.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/a0JXDrSnztw": {
+  "file": "a445157f1ceb1f888542d92e.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/jBURVJcu7tk": {
+  "file": "e39179a12814bf78d3ffaf7f.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/R2tu-gMtBYs/sections": {
+  "file": "1bcac4339ce4ce2ac86bd8e6.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/FKs_QRlnhbs/summary": {
+  "file": "8e3159e9ffdd15d3e55a0ec7.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/cbkWYIFsKgU/summary": {
+  "file": "80bfe53ba3def4ee51aabdb1.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/FKs_QRlnhbs/sections": {
+  "file": "ce8da9ef520dbc935cb4bbba.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/iLA-4-A33t4/sections": {
+  "file": "d36e8e3a16528836b54841a6.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/iLA-4-A33t4": {
+  "file": "71cf34776e65a1b34ce305a0.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/FKs_QRlnhbs": {
+  "file": "c57e9a5a197f7eb2d872a33b.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/R2tu-gMtBYs": {
+  "file": "b56be049981c8e346bf322f5.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/cbkWYIFsKgU/sections": {
+  "file": "d9e96833d1e4bf8395d73259.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/cbkWYIFsKgU": {
+  "file": "5876093c272af615289fa8e1.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/running?from=1955-10-17&to=1955-10-17&limit=6": {
+  "file": "06ca195364e577429e25ec14.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/summaries?from=1954-10-18&to=1954-11-01": {
+  "file": "391361b11e48a57d95af09fd.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/running?from=1954-10-18&to=1954-11-01&limit=6": {
+  "file": "f8a612559a269270383ee5f2.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/summaries?from=1955-09-18&to=1955-10-17": {
+  "file": "927d3c1473c26b459726fd11.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/running?from=1955-09-18&to=1955-10-17&limit=6": {
+  "file": "07a9c33522cf128af3834d38.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/search?q=poison&mode=words&limit=30": {
+  "file": "6ea9b5ddea6177fbc03dd0f6.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/match?q=a+man+is+wrongly+accused+and+Holmes+proves+he+is+innocent": {
+  "file": "15a3ffe44388436c02e8119a.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/sections?q=a+man+is+wrongly+accused+and+Holmes+proves+he+is+innocent&mode=words&limit=40": {
+  "file": "168a3f7dd3a09dd3a2b8311a.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/search?q=a+man+is+wrongly+accused+and+Holmes+proves+he+is+innocent&mode=words&limit=30": {
+  "file": "a346b3361de839b69d28268b.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/onscreen?q=a+man+is+wrongly+accused+and+Holmes+proves+he+is+innocent&mode=words&limit=30": {
+  "file": "46fc4653b343f23301ff1ec6.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/search?q=a+man+is+wrongly+accused+and+Holmes+proves+he+is+innocent&mode=similar&limit=30": {
+  "file": "4f3803babd782d4f3500fedc.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/sections?q=a+man+is+wrongly+accused+and+Holmes+proves+he+is+innocent&mode=similar&limit=40": {
+  "file": "11c9d72a06a9af8752cc3c16.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/match?q=xyzzyville": {
+  "file": "ee90853995642d21f314ac64.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/sections?q=xyzzyville&mode=words&limit=40": {
+  "file": "c845dd47797b3cea0f68bf50.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/search?q=xyzzyville&mode=words&limit=30": {
+  "file": "cec8b700953a8eecf221974d.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/onscreen?q=xyzzyville&mode=words&limit=30": {
+  "file": "cca7fa88caf59e9e358f1d20.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/match?q=poison": {
+  "file": "b66d01d9fd9aa28179a2c01c.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/onscreen?q=poison&mode=words&limit=30": {
+  "file": "e149d7bf3b81b887088b25b8.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/sections?q=poison&mode=words&limit=40": {
+  "file": "b8954c72a48f33587edf9b41.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/match?q=murder": {
+  "file": "59a2b13a1c4937a6283a155f.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/onscreen?q=murder&mode=words&limit=30": {
+  "file": "4bda7ccf019dab5dbe0c476f.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/search?q=murder&mode=words&limit=30": {
+  "file": "25f341f06dab9cb4cabe7f03.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/sections?q=murder&mode=words&limit=40": {
+  "file": "33055378367cee0493aa6278.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/onscreen?q=murder&mode=words&limit=30&offset=30": {
+  "file": "49b165a8b16532186625b9a5.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/sections?q=murder&mode=words&limit=40&offset=40": {
+  "file": "c25096e382e7558318f36a84.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/search?q=murder&mode=words&limit=30&offset=30": {
+  "file": "0e11a39c82fdae2c68ee817f.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=share&by=word&where=%7B%22field%22%3A%22who%22%2C%22op%22%3A%22is%22%2C%22value%22%3A%22Sherlock+Holmes%22%7D&limit=10": {
+  "file": "3e429a882cf03e5c2ad0de4b.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=term&by=word&where=%7B%22field%22%3A%22who%22%2C%22op%22%3A%22is%22%2C%22value%22%3A%22Sherlock+Holmes%22%7D&limit=10": {
+  "file": "192a4df60fb7f1e206db4619.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/person/Sherlock%20Holmes?limit=24": {
+  "file": "9ecf49e43c1db75c1e7f86b5.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=Sherlock+Holmes": {
+  "file": "3d903cc465c0a13c06d1bc05.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/person/Sherlock%20Holmes/sections?limit=12": {
+  "file": "64d438c8c4c0e6dfcfd66b05.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/vocabulary": {
+  "file": "2b737c807bcaa45b4fae195e.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=speech&by=speaker&shape=leaderboard&limit=8": {
+  "file": "de9eb7f8391cabe7cc9ec6ef.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=recordings&by=speaker&shape=leaderboard&limit=8": {
+  "file": "b40d5436c7c5466d9f05673d.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=speech&by=year&shape=line": {
+  "file": "1bbc105c75ed97c9e7c4f6b4.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=recordings&by=year&shape=bar": {
+  "file": "a7f4c782647cbefa80e06844.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=term&by=speaker&shape=leaderboard&limit=8&where=%7B%22field%22%3A%22what%22%2C%22op%22%3A%22is%22%2C%22value%22%3A%22murder%22%7D": {
+  "file": "709eab11072bb76c35c03009.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=turns&by=content&shape=leaderboard&limit=8": {
+  "file": "ff6ee19cc27f045b118445e4.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=term&by=year&shape=bar&where=%7B%22field%22%3A%22what%22%2C%22op%22%3A%22is%22%2C%22value%22%3A%22husband%22%7D": {
+  "file": "515e19d88995cfa4e749f50b.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/stats/query?metric=term&by=year&shape=bar&where=%7B%22field%22%3A%22what%22%2C%22op%22%3A%22is%22%2C%22value%22%3A%22Lestrade%22%7D": {
+  "file": "999876e28ed647e90d81443d.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=husband": {
+  "file": "0b78f99d511aa319f03b1aa4.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=evidence": {
+  "file": "c981ab0ffb88d7d135a78e43.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=Lestrade": {
+  "file": "8d5862240f340a557abce250.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=murder": {
+  "file": "b5431b1e4b898ed78a5fb61a.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=revolver": {
+  "file": "6980625f980fd807af2e52e2.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=Baker+Street": {
+  "file": "9e76469dac01d5f43f5c7969.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/thread?q=poison": {
+  "file": "a27dded87331067618bc8a4e.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/poison": {
+  "file": "fdeadd4b521a3a7276e811ab.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/4U-274KpdmQ": {
+  "file": "ce88b8a07aea0572370c3cef.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/4U-274KpdmQ/sections": {
+  "file": "0a2cd3bd9d67002aacd1fadd.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/4U-274KpdmQ/presence?gap=5&limit=12": {
+  "file": "97e39f735a2e40f58b78cc0e.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/4U-274KpdmQ/transcript?start=0&window=600": {
+  "file": "21876eaacc3d19064d418a2f.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/catalogue/heard": {
+  "file": "088c2a8e6adb76755fb6d966.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/moment/4U-274KpdmQ%40600.00": {
+  "file": "76de0c076f3ef00f64c753ed.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/4U-274KpdmQ/find?q=mr&limit=500": {
+  "file": "815558814fc41bb02c3fc08a.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/4U-274KpdmQ/transcript?start=600&window=600": {
+  "file": "73f0a39f038706bae7aefeca.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/moment/jBURVJcu7tk@136.02": {
+  "file": "b4d6d3f591f00d914b56e2ba.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/moment/4U-274KpdmQ@0.00": {
+  "file": "46ad8e9dd66c4891dc521eca.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/person/Dr.%20Watson?limit=24": {
+  "file": "72c39db1c9580c907105d345.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/YLGqQfhZWpM": {
+  "file": "5980537c57cbfca7b82d8822.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/content/ckzjuKyKhs4": {
+  "file": "64fa3a8b709e8b58a7184d1c.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/summaries?from=1954-12-01&to=1955-01-31": {
+  "file": "c0839704a11e7ed910e4df07.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/lore/running?from=1954-12-01&to=1955-01-31&limit=6": {
+  "file": "97b61a17d85cce6d65a988ca.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ },
+ "/api/demo/moment/aRy9CKjbMXg@242.00": {
+  "file": "a30b8ebbb2e8684cc7b7fe00.json.gz",
+  "status": 200,
+  "content-type": "application/json"
+ }
+}
