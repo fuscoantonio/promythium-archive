@@ -1,9 +1,13 @@
 # promythium-archive
 
-A public website for a library of recordings: search what was said, see who said
-it and who was on screen, and jump to the moment. It is built on
-[promythium](https://github.com/fuscoantonio/promythium), which transcribes,
-recognizes and indexes; this site shows what it found.
+A template for a website of your own recordings: a show, a podcast, a lecture
+series. Visitors search what was said, see who said it and who was on screen, and
+jump to the moment.
+
+Nothing in it is tied to one show. The name, the people and the pages come from
+your [promythium](https://github.com/fuscoantonio/promythium) workspace, which
+transcribes, recognizes and indexes the recordings; the colors and texts are
+[settings](#make-it-yours).
 
 ![Search results, grouped by episode on a timeline, with who was seen and heard](docs/search.jpg)
 
@@ -14,8 +18,8 @@ recognizes and indexes; this site shows what it found.
 | ![Frames found by describing the picture](docs/scenes.jpg) | ![A word over the years, and who says it](docs/thread.jpg) |
 | ![The recurring stories and how they connect](docs/lore.jpg) | ![Statistics](docs/stats.jpg) |
 
-The pictures show an archive of the 1954 *Sherlock Holmes* television series,
-which is in the public domain.
+The pictures are an example: the site pointed at the 1954 *Sherlock Holmes*
+television series, which is in the public domain.
 
 ## What it does
 
