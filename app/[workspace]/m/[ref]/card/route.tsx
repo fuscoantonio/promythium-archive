@@ -1,4 +1,4 @@
-import { CREDIT } from "@/lib/site";
+import { CREDIT, THEME } from "@/lib/site";
 import { ImageResponse } from "next/og";
 import { moment } from "@/lib/api";
 import { faceMap } from "@/lib/faces";
@@ -12,7 +12,15 @@ export const SIZE = { width: 1200, height: 630 };
 const size = SIZE;
 
 const BASE = process.env.PROMYTHIUM_API ?? "http://127.0.0.1:8000";
-const INK = "#E7EBE8", MUTED = "#8A9498", ACCENT = "#46D392", GROUND = "#0F1214";
+/* The dark side of the site's palette, written out because the renderer reads no stylesheet: test/themes.mjs holds
+   them to globals.css. */
+const GREEN = { accent: "#46D392", ground: "#0F1214", raised: "#1B2022", glow: "#14201A" };
+const PALETTES: Record<string, typeof GREEN> = {
+  violet: { accent: "#C4A5FD", ground: "#0E0B14", raised: "#1E1929", glow: "#1C1430" },
+  amber: { accent: "#F0B35A", ground: "#111112", raised: "#202023", glow: "#241C10" },
+};
+const { accent: ACCENT, ground: GROUND, raised: RAISED, glow: GLOW } = PALETTES[THEME ?? ""] ?? GREEN;
+const INK = "#E7EBE8", MUTED = "#8A9498";
 
 async function inline(url: string): Promise<string | null> {
   try {
@@ -71,10 +79,11 @@ export async function GET(_req: Request, { params }: { params: Promise<{ workspa
           <img src={frame} alt="" width={1200} height={630}
                style={{ position: "absolute", inset: 0, width: 1200, height: 630, objectFit: "cover", opacity: 0.55 }} />
         )}
-        <div style={{ position: "absolute", inset: 0, display: "flex",
+        {/* a size, because the renderer gives `inset` none and then draws nothing */}
+        <div style={{ position: "absolute", top: 0, left: 0, width: 1200, height: 630, display: "flex",
                       background: frame
-                        ? "linear-gradient(90deg, rgba(15,18,20,0.96) 0%, rgba(15,18,20,0.88) 55%, rgba(15,18,20,0.35) 100%)"
-                        : "linear-gradient(135deg, #0F1214 0%, #14201A 100%)" }} />
+                        ? `linear-gradient(90deg, ${GROUND}CC 0%, ${GROUND}A6 55%, ${GROUND}33 100%)`
+                        : `linear-gradient(135deg, ${GROUND} 0%, ${GLOW} 100%)` }} />
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: "56px 64px", width: "100%", height: "100%" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 18, color: MUTED, fontSize: 26 }}>
             <span style={{ display: "flex", padding: "4px 14px", border: `2px solid ${ACCENT}`, color: ACCENT, borderRadius: 999, fontSize: 22, letterSpacing: 1 }}>
@@ -92,7 +101,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ workspa
                 <img src={face} alt="" width={64} height={64}
                      style={{ width: 64, height: 64, borderRadius: 999, objectFit: "cover", border: `3px solid ${ACCENT}` }} />
               ) : who ? (
-                <span style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 64, height: 64, borderRadius: 999, background: "#1B2022", border: `3px solid ${ACCENT}`, color: INK, fontSize: 24, fontWeight: 700 }}>
+                <span style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 64, height: 64, borderRadius: 999, background: RAISED, border: `3px solid ${ACCENT}`, color: INK, fontSize: 24, fontWeight: 700 }}>
                   {initials(who)}
                 </span>
               ) : null}

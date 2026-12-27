@@ -85,7 +85,7 @@ const PAGES = [
     mustNot: ['class="ep-actbar"', 'class="act '] },
   { path: "/browse", must: ["The Red Headed League", "The Case of Lady Beryl"] },
   { path: `/m/${EPISODE}@${EPISODE_AT}.00`, must: ["One moment, in context", 'class="turn"', "Share this moment",
-                                        "Download image", '/card?v=1" download=', "/card?v=1"],
+                                        "Download image", '/card?v=2" download=', "/card?v=2"],
     before: [['<section class="mo-share"', 'class="turn"']] },
   { path: `/w/${EPISODE}?q=${plus(COMMON)}`, must: ["ep-nav", "ep-strip-hit", "found"] },
   { path: `/w/${EPISODE}?q=${plus(COMMON)}&t=${EPISODE_AT}`, must: ["ep-nav", "ep-turn", " found", "data-occ"] },

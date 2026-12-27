@@ -381,7 +381,7 @@ export function Brain({ workspace, graph, layout }: { workspace: string; graph: 
           </div>
           <p className="br-foot faint">
             {nodes.length.toLocaleString()} nodes · {edges.length.toLocaleString()} connections{year ? ` · ${year}` : ""}.
-            {" "}Size is how much evidence a node carries; colour is its kind; a line is a connection.
+            {" "}Size is how much evidence a node carries; color is its kind; a line is a connection.
             {" "}<span className="br-how">Drag to move, scroll to zoom, twist or ↺↻ to turn. Pull a node out and it stays put; double-click it to let go.</span>
           </p>
         </div>

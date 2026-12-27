@@ -93,6 +93,22 @@ const b = await chromium.launch({
 /* Each part opens its own pages, so a few run side by side. */
 const PARTS = [
 async () => {
+  /* Now and then hydration fails and React draws the whole document again: here every time, by changing a tag. */
+  const p = await b.newPage({ colorScheme: "light" });
+  const errors = [];
+  p.on("pageerror", (e) => errors.push(e.message));
+  await p.addInitScript(() => localStorage.setItem("theme", "dark"));
+  await p.route(`http://localhost:${PORT_SITE}/`, async (route) => {
+    const res = await route.fetch();
+    const html = await res.text();
+    await route.fulfill({ response: res, body: html.replace('<header class="site">', '<section class="site">') });
+  });
+  await p.goto(`http://localhost:${PORT_SITE}/`, { waitUntil: "networkidle" });
+  check("the reader's dark theme survives React drawing the page again",
+    [errors.some((e) => /#418/.test(e)), await p.evaluate(() => document.documentElement.dataset.theme ?? null)], [true, "dark"]);
+  await p.close();
+},
+async () => {
   const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
   await p.goto(`http://localhost:${PORT_SITE}/w/${EPISODE}?q=${plus(COMMON)}`, { waitUntil: "networkidle", timeout: 60000 });
   const box = p.locator(".ep-nav input").first();

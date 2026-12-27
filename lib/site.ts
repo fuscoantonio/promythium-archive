@@ -4,7 +4,7 @@ const text = (v: string | undefined) => v?.trim() || null;
 const list = (v: string | undefined) => (v ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 
 export const SITE_URL = (text(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000").replace(/\/$/, "");
-/* A palette of globals.css; without one, or with a name it does not have, the default green. */
+/* A palette of globals.css, violet or amber; without one, or with a name it does not have, the default green. */
 export const THEME = text(process.env.NEXT_PUBLIC_THEME);
 export const ABOUT = text(process.env.NEXT_PUBLIC_ABOUT);
 export const CONTACT_EMAIL = text(process.env.NEXT_PUBLIC_CONTACT_EMAIL);
@@ -19,4 +19,4 @@ export const PRODUCT_URL = "https://github.com/fuscoantonio/promythium";
 
 /* Cards are cached for a year by the edge, browsers and chat apps, so a changed card needs a new address:
    bump this whenever what a card draws changes. */
-export const CARD_VERSION = "1";
+export const CARD_VERSION = "2";

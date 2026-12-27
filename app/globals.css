@@ -1,7 +1,7 @@
 /* --faint must clear 4.5:1 on white AND on the grey band, the harder of the two. */
 :root{
   --ground:#F1F3F1; --surface:#FFFFFF; --raised:#FAFBFA;
-  --ink:#14181A; --muted:#5C6669; --faint:#656E72;
+  --ink:#14181A; --muted:#5C6669; --faint:#616A6E;
   --rule:#DCE0DC; --rule-strong:#C6CCC7;
   --accent:#17714A; --wash:#DCF0E5; --on-accent:#FFFFFF;
   --shadow:0 1px 2px rgba(20,24,26,.05), 0 8px 24px -16px rgba(20,24,26,.25);
@@ -13,7 +13,7 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --ground:#0F1214; --surface:#161A1C; --raised:#1B2022;
-    --ink:#E7EBE8; --muted:#8A9498; --faint:#838C90;
+    --ink:#E7EBE8; --muted:#8A9498; --faint:#879094;
     --rule:#242A2C; --rule-strong:#333B3E;
     --accent:#46D392; --wash:#12312479; --on-accent:#0F1214;
     --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.8);
@@ -21,33 +21,62 @@
 }
 :root[data-theme="dark"]{
   --ground:#0F1214; --surface:#161A1C; --raised:#1B2022;
-  --ink:#E7EBE8; --muted:#8A9498; --faint:#838C90;
+  --ink:#E7EBE8; --muted:#8A9498; --faint:#879094;
   --rule:#242A2C; --rule-strong:#333B3E;
   --accent:#46D392; --wash:#12312479; --on-accent:#0F1214;
   --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.8);
 }
 
-/* Palettes are applied to a wrapper, not :root, so they render server-side with
-   no flash; a wrapper cannot restyle <body>, so palettes leave --ground alone.
-   Each needs all three blocks (light, system dark, dark toggle) or the missing
-   ones fall back to the default green. */
-[data-palette="violet"]{
-  --accent:#6D28D9; --wash:#EDE7FB;
-  --viz:#8B5CF6; --viz-peak:#6D28D9;
-  --ground:#F4F2F8; --raised:#F8F6FC; --rule:#E4E0EC; --rule-strong:#CFC9DB; --sunk:#ECE8F3;
-}
+/* Palettes other than the default green. Applied to a wrapper, not :root, so they
+   render server-side with no flash; a wrapper cannot restyle <body>, so it paints
+   its own ground. Each needs all three blocks (light, system dark, dark toggle)
+   with the same tokens, or the missing ones fall back to green: test/themes.mjs. */
 [data-palette]{background:var(--ground); min-height:100dvh}
+[data-palette="violet"]{
+  --accent:#6D28D9; --wash:#EDE7FB; --on-accent:#FFFFFF;
+  --viz:#8B5CF6; --viz-peak:#6D28D9;
+  --ground:#F4F2F8; --surface:#FFFFFF; --raised:#F8F6FC; --rule:#E4E0EC; --rule-strong:#CFC9DB; --sunk:#ECE8F3;
+  --hit:#7C3AED; --hit-soft:#B79CF0; --mark:#E6D9FB;
+  --src-happened:#6D28D9; --src-speech:#0891B2; --src-screen:#9333EA; --src-scenes:#5B21B6;
+}
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) [data-palette="violet"]{
-    --accent:#C4A5FD; --wash:#2E1B4D79;
+    --accent:#C4A5FD; --wash:#2E1B4D79; --on-accent:#0F1214;
     --viz:#A78BFA; --viz-peak:#DDD0FE;
     --ground:#0E0B14; --surface:#171320; --raised:#1E1929; --rule:#2A2438; --rule-strong:#3A3350; --sunk:#120F1A;
+    --hit:#A78BFA; --hit-soft:#5B3FA8; --mark:rgba(167,139,250,.30);
+    --src-happened:#9B7BF3; --src-speech:#0EA5C6; --src-screen:#BD45D6; --src-scenes:#8B7BD9;
   }
 }
 :root[data-theme="dark"] [data-palette="violet"]{
-  --accent:#C4A5FD; --wash:#2E1B4D79;
+  --accent:#C4A5FD; --wash:#2E1B4D79; --on-accent:#0F1214;
   --viz:#A78BFA; --viz-peak:#DDD0FE;
   --ground:#0E0B14; --surface:#171320; --raised:#1E1929; --rule:#2A2438; --rule-strong:#3A3350; --sunk:#120F1A;
+  --hit:#A78BFA; --hit-soft:#5B3FA8; --mark:rgba(167,139,250,.30);
+  --src-happened:#9B7BF3; --src-speech:#0EA5C6; --src-screen:#BD45D6; --src-scenes:#8B7BD9;
+}
+[data-palette="amber"]{
+  --accent:#94500B; --wash:#FBEBD3; --on-accent:#FFFFFF;
+  --viz:#C77B1E; --viz-peak:#8A4A08;
+  --ground:#F5F4F2; --surface:#FFFFFF; --raised:#FAF9F7; --rule:#E3E0DB; --rule-strong:#CCC7BF; --sunk:#EDEAE5;
+  --hit:#B4660F; --hit-soft:#F0CF9E; --mark:#F8DDB0;
+  --src-happened:#8F520D; --src-speech:#026FD7; --src-screen:#901674; --src-scenes:#40A47E;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) [data-palette="amber"]{
+    --accent:#F0B35A; --wash:#3A2A1079; --on-accent:#1A1206;
+    --viz:#D9963A; --viz-peak:#FFD79A;
+    --ground:#111112; --surface:#19191B; --raised:#202023; --rule:#2A2A2E; --rule-strong:#3A3A40; --sunk:#141415;
+    --hit:#E9A84A; --hit-soft:#7A5420; --mark:rgba(240,179,90,.28);
+    --src-happened:#C98A2E; --src-speech:#348FF9; --src-screen:#C0459E; --src-scenes:#1F7D5C;
+  }
+}
+:root[data-theme="dark"] [data-palette="amber"]{
+  --accent:#F0B35A; --wash:#3A2A1079; --on-accent:#1A1206;
+  --viz:#D9963A; --viz-peak:#FFD79A;
+  --ground:#111112; --surface:#19191B; --raised:#202023; --rule:#2A2A2E; --rule-strong:#3A3A40; --sunk:#141415;
+  --hit:#E9A84A; --hit-soft:#7A5420; --mark:rgba(240,179,90,.28);
+  --src-happened:#C98A2E; --src-speech:#348FF9; --src-screen:#C0459E; --src-scenes:#1F7D5C;
 }
 
 *{box-sizing:border-box}
@@ -631,7 +660,7 @@ footer.coverage b{color:var(--muted); font-weight:600}
     /* The dark vivid set already clears 4.75 as text; the text variants
        differ only where it did not. */
     --s1t:#3987e5; --s2t:#d95926; --s3t:#199e70; --s4t:#c98500;
-    --s5t:#d55181; --s6t:#129512; --s7t:#9085e9; --s8t:#e66767;
+    --s5t:#db5f8c; --s6t:#189c18; --s7t:#9085e9; --s8t:#e66767;
     --s-othert:#7a8487;
     --seq1:#0d366b; --seq2:#104281; --seq3:#184f95; --seq4:#256abf;
     --seq5:#2a78d6; --seq6:#5598e7; --seq7:#9ec5f4;
@@ -642,7 +671,7 @@ footer.coverage b{color:var(--muted); font-weight:600}
   --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767;
   --s-other:#5C6669;
   --s1t:#3987e5; --s2t:#d95926; --s3t:#199e70; --s4t:#c98500;
-  --s5t:#d55181; --s6t:#129512; --s7t:#9085e9; --s8t:#e66767;
+  --s5t:#db5f8c; --s6t:#189c18; --s7t:#9085e9; --s8t:#e66767;
   --s-othert:#7a8487;
   --seq1:#0d366b; --seq2:#104281; --seq3:#184f95; --seq4:#256abf;
   --seq5:#2a78d6; --seq6:#5598e7; --seq7:#9ec5f4;
@@ -776,16 +805,13 @@ footer.coverage b{color:var(--muted); font-weight:600}
   --cond:var(--font-cond),var(--font-sans),ui-sans-serif,system-ui,sans-serif;
   --serif:var(--font-serif),Charter,"Bitstream Charter","Iowan Old Style",Georgia,"Times New Roman",serif;
   --mono:var(--font-mono),ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
-  --sunk:#ECE8F3; --hit:var(--accent); --hit-soft:#B79CF0; --mark:#E6D9FB; --unsure:#B5791A;
+  --sunk:#E8ECE9; --hit:var(--accent); --hit-soft:#9CD3B7; --mark:#C9EBD8; --unsure:#B5791A; --accent-2:#22B8DC;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){ --sunk:#120F1A; --hit:#A78BFA; --hit-soft:#5B3FA8; --mark:rgba(167,139,250,.30); --unsure:#D9A441 }
+  :root:not([data-theme="light"]){ --sunk:#121618; --hit:var(--accent); --hit-soft:#1F6B4A; --mark:rgba(70,211,146,.26); --unsure:#D9A441; --accent-2:#5FD9F2 }
 }
-:root[data-theme="dark"]{ --sunk:#120F1A; --hit:#A78BFA; --hit-soft:#5B3FA8; --mark:rgba(167,139,250,.30); --unsure:#D9A441 }
-/* The second hue is for two small hover signals only, never a second accent. */
-[data-palette="violet"]{ --hit:#7C3AED; --sunk:#ECE8F3; --accent-2:#22B8DC }
-@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) [data-palette="violet"]{ --hit:#A78BFA; --sunk:#120F1A; --accent-2:#5FD9F2 } }
-:root[data-theme="dark"] [data-palette="violet"]{ --hit:#A78BFA; --sunk:#120F1A; --accent-2:#5FD9F2 }
+:root[data-theme="dark"]{ --sunk:#121618; --hit:var(--accent); --hit-soft:#1F6B4A; --mark:rgba(70,211,146,.26); --unsure:#D9A441; --accent-2:#5FD9F2 }
+/* --accent-2 is for two small hover signals only, never a second accent. */
 
 .rs-range{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:22px 32px; padding:22px 0 8px; align-items:start}
 @media (max-width:900px){.rs-range{grid-template-columns:1fr}}
@@ -981,13 +1007,13 @@ a.rs-at:hover{color:var(--accent)}
 .rs-detail,.rs-epbar-wait{grid-column:1 / -1; margin-top:12px}
 .rs-detail .rs-gcast{margin-bottom:10px}
 
-/* One colour per SOURCE, validated for colour-vision deficiency on both
-   surfaces; the weakest dark pair relies on mark position and labels. */
-:root{ --src-happened:#6D28D9; --src-speech:#0891B2; --src-screen:#9333EA; --src-scenes:#5B21B6 }
+/* One color per SOURCE. Green's and amber's stay apart under color-vision
+   deficiency on both surfaces; violet's rely on mark position and labels. */
+:root{ --src-happened:#45A47A; --src-speech:#3284D0; --src-screen:#901674; --src-scenes:#905211 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){ --src-happened:#9B7BF3; --src-speech:#0EA5C6; --src-screen:#BD45D6; --src-scenes:#8B7BD9 }
+  :root:not([data-theme="light"]){ --src-happened:#53B086; --src-speech:#0F92F7; --src-screen:#B13B92; --src-scenes:#8A6E08 }
 }
-:root[data-theme="dark"]{ --src-happened:#9B7BF3; --src-speech:#0EA5C6; --src-screen:#BD45D6; --src-scenes:#8B7BD9 }
+:root[data-theme="dark"]{ --src-happened:#53B086; --src-speech:#0F92F7; --src-screen:#B13B92; --src-scenes:#8A6E08 }
 
 .logo{font-family:var(--cond); font-size:22px; font-weight:700; letter-spacing:-.01em}
 .logo b{font-weight:700}
@@ -1015,7 +1041,8 @@ a.rs-at:hover{color:var(--accent)}
 .rs-src[data-src="scenes"]{--src:var(--src-scenes)}
 .rs-src{border-top:3px solid var(--src, var(--rule))}
 .rs-src[aria-current="true"]{border-color:var(--src); background:color-mix(in srgb, var(--src) 9%, var(--surface))}
-.rs-src[aria-current="true"] .v{color:var(--src)}
+/* A chart color is only held to 3:1, so letters in it lean on the ink. */
+.rs-src[aria-current="true"] .v{color:color-mix(in srgb, var(--src) 65%, var(--ink))}
 .rs-src.off{border-top-color:var(--src)}
 .rs-legend .l-sec{background:var(--src-happened)}
 .rs-legend .l-line{background:var(--src-speech)}
