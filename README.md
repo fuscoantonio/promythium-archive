@@ -1,13 +1,13 @@
 # promythium-archive
 
-A template for a website of your own recordings: a show, a podcast, a lecture
-series. Visitors search what was said, see who said it and who was on screen, and
-jump to the moment.
+A website for any collection of recordings: a podcast, a lecture series, a
+family archive. Visitors search what was said, see who said it and who was on
+screen, and jump to the moment.
 
-Nothing in it is tied to one show. The name, the people and the pages come from
-your [promythium](https://github.com/fuscoantonio/promythium) workspace, which
-transcribes, recognizes and indexes the recordings; the colors and texts are
-[settings](#make-it-yours).
+Nothing in it is tied to one subject. The name, the people and the pages come
+from your [promythium](https://github.com/fuscoantonio/promythium) workspace,
+which transcribes, recognizes and indexes the recordings; the colors and texts
+are [settings](#make-it-yours).
 
 ![Search results, grouped by episode on a timeline, with who was seen and heard](docs/search.jpg)
 
