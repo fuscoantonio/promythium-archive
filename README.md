@@ -14,10 +14,10 @@ are [settings](#make-it-yours).
 | | |
 |---|---|
 | ![The home page with the latest episodes](docs/home.jpg) | ![An episode: who speaks and who is on camera, minute by minute](docs/episode.jpg) |
-| ![The transcript, with who is speaking](docs/transcript.jpg) | ![What happened in an episode, section by section](docs/sections.jpg) |
-| ![One person: first and latest words, appearances by year](docs/person.jpg) | ![The recurring stories and how they connect](docs/lore.jpg) |
-| ![Frames found by describing the picture](docs/scenes.jpg) | ![A word over the years, and who says it](docs/thread.jpg) |
-| ![Statistics](docs/stats.jpg) | ![The same search in light mode](docs/search-light.jpg) |
+| ![The transcript, with who is speaking](docs/transcript.jpg) | ![One person: first and latest words, appearances by year](docs/person.jpg) |
+| ![The recurring stories and how they connect](docs/lore.jpg) | ![A word over the years, and who says it](docs/thread.jpg) |
+| ![Frames found by describing the picture](docs/scenes.jpg) | ![Statistics](docs/stats.jpg) |
+| ![What happened in an episode, section by section](docs/sections.jpg) | ![Everyone the archive knows, with how long they were heard and seen](docs/people.jpg) |
 
 The pictures are an example: the site pointed at the 1954 *Sherlock Holmes*
 television series, which is in the public domain. They use the amber theme; there
