@@ -1,8 +1,8 @@
 # promythium-archive
 
-A website for any collection of recordings: a podcast, a lecture series, a
-family archive. Visitors search what was said, see who said it and who was on
-screen, and jump to the moment.
+**A searchable archive for any collection of recordings**: a podcast, a lecture
+series, a family's tapes. Find what was said, who said it and who was on screen,
+and jump to the exact moment.
 
 Nothing in it is tied to one subject. The name, the people and the pages come
 from your [promythium](https://github.com/fuscoantonio/promythium) workspace,
